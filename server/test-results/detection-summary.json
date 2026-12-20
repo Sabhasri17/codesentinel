@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-19T15:57:51.257Z",
+  "note": "These numbers describe ONLY this small labelled dataset. They are not a general accuracy claim.",
+  "vulnerable": {
+    "cases": 17,
+    "expectedRules": 18,
+    "detectedRules": 18,
+    "missed": []
+  },
+  "corrected": {
+    "cases": 10,
+    "cleanCases": 10,
+    "findingsRaised": 0,
+    "forbiddenRulesFound": []
+  },
+  "realSamples": {
+    "vulnerable": {
+      "findings": 16,
+      "critical": 5,
+      "expectedRules": 10,
+      "detectedRules": 10,
+      "missed": []
+    },
+    "corrected": {
+      "findings": 0,
+      "critical": 0,
+      "forbiddenRulesFound": []
+    }
+  }
+}
